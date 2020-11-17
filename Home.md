@@ -2,7 +2,7 @@
 
 ## Rules
 
-* Every issue that you are assigned has a checklist with your name, check-mark it when you finish your part of the issue.
+* Every issue that you are assigned has a checkbox with your name, check-mark it when you finish your part of the issue.
 * The last one to check-mark an issue has to close it.
 
 ## Team
