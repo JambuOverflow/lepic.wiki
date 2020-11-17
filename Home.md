@@ -7,6 +7,15 @@
 
 ## Team
 
+* Aian Shay - Backend Dev & Requirement Engineer
+* Takeshi Yoshikawa - Backend Dev & Software Tester
+* Isabela Maues - Frontend Dev & Requirement Engineer
+* Felipe Oliveira - Frontend Dev & Software Architect
+* João Victor Canavarro - Frontend Dev & Software Tester
+* Pedro Victor Arouck - Backend Dev & Requirement Engineer
+* Renan Fonseca Cunha - Backend Dev & Project Manager
+* Vitor Novaes Cantão - Fullstack Dev & Software Architect
+
 ## Documentation
 
 * [Google Drive w/ Restricted Links](https://drive.google.com/drive/folders/1GjJzDEoEv2xmcm3Z9k28Ro121kAALT1K)
