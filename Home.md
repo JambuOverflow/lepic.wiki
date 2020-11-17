@@ -19,4 +19,5 @@
 
 * [Original requirements with comments](https://docs.google.com/document/d/1G6QDAHeg57RUrg7Ormm1C21lwNI5f1crjdSHH5iTV4U/edit?usp=sharing)
 * [User Story List](https://www.overleaf.com/read/rxnvdtkftcxv)
+* [Project FAQ](https://docs.google.com/document/d/1wcdE_8shP4irWz1atTvovNg19QJEOEAa7-woR2WAJZ4/)
 
