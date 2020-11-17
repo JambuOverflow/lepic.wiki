@@ -1,18 +1,22 @@
 # Welcome to the LEPIC wiki!
 
-* [Google Drive w/ Restricted Links](https://drive.google.com/drive/folders/1GjJzDEoEv2xmcm3Z9k28Ro121kAALT1K)
+## Rules
+
+* Every issue that you are assigned has a checklist with your name, check-mark it when you finish your part of the issue.
+* The last one to check-mark an issue has to close it.
 
 ## Team
 
-* Aian Shay: Django Developer and 
+## Documentation
 
-## Planning
+* [Google Drive w/ Restricted Links](https://drive.google.com/drive/folders/1GjJzDEoEv2xmcm3Z9k28Ro121kAALT1K)
+
+### Planning
 
 * [Schedule](https://docs.google.com/spreadsheets/d/1oKpuGnFyAJ_-OieD9OnyenQ69RgqjFhhp-vqsgD1Wqc/edit#gid=858364581)
 
-## Requirements
+### Requirements
 
 * [Original requirements with comments](https://docs.google.com/document/d/1G6QDAHeg57RUrg7Ormm1C21lwNI5f1crjdSHH5iTV4U/edit?usp=sharing)
 * [User Story List](https://www.overleaf.com/read/rxnvdtkftcxv)
-
 
