@@ -18,8 +18,6 @@
 
 ## Documentation
 
-* [Google Drive w/ Restricted Links](https://drive.google.com/drive/folders/1GjJzDEoEv2xmcm3Z9k28Ro121kAALT1K)
-
 ### Rules
 
 * [Score Rules](https://conf.researchr.org/home/icse-2021/score-2021#Call-for-Participation)
