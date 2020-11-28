@@ -13,7 +13,7 @@
 * Felipe Oliveira - Frontend Dev & Software Architect
 * João Victor Canavarro - Frontend Dev & Software Tester
 * Pedro Victor Arouck - Backend Dev & Requirement Engineer
-* Renan Fonseca Cunha - Backend Dev & Project Manager
+* Renan Fonseca Cunha - Frontend Dev & Project Manager
 * Vitor Novaes Cantão - Fullstack Dev & Software Architect
 
 ## Documentation
